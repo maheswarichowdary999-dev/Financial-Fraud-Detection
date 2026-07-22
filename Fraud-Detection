@@ -1,0 +1,1 @@
+I developed an end-to-end Financial Fraud Detection System using Python, Machine Learning, Scikit-learn, and Stream-lit.The application predicts whether a bank transaction is fraudulent based on transaction details. I built the complete pipeline from data pre-processing and modeltraining to deploying it as an interactive web application.
